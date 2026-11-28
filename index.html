@@ -1,340 +1,473 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pushpendra Singh Bhadoriya Web Developer</title>
-    <link rel="shortcut icon" href="images/fevicon/Fevicon.png" type="image/x-icon">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-      .about-me {
-        padding-top: 40px;
-        padding-bottom: 40px;
-      }
-      .scrollable-img {
-        overflow: auto;
-        box-sizing:border-box;
-        display: block;
-        float: none;
-        line-height: 22.4px;
-        position: static;
-        z-index: auto;
-        border-radius: 12px;
-        margin-bottom: 1rem;
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pushpendra Singh Bhadoriya | Performance Marketer</title>
+  <link rel="shortcut icon" href="images/fevicon/Fevicon.png" type="image/x-icon">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .about-me {
+      padding-top: 40px;
+      padding-bottom: 40px;
+    }
 
-      }
-      .scrollable-div {
-        overflow: auto;
-        width: 100%;
-        height: 400px;
-        overflow:scroll;
-        border-radius: 12px;
-        text-align: center;
-        margin-bottom: 1rem;
-      }
-      .center {
-        text-align: center;
-      }
-      .middle {
-        margin: 0px auto 26px auto;
-        width: 91px;
-      }
-    </style>
+    .project-links {
+      margin-top: 20px;
+    }
+
+    .project-links a {
+      display: inline-block;
+      padding: 10px 16px;
+      border: 1px solid currentColor;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: opacity 0.2s ease;
+    }
+
+    .project-links a:hover {
+      opacity: 0.7;
+    }
+
+    .scrollable-img {
+      overflow: auto;
+      box-sizing: border-box;
+      display: block;
+      float: none;
+      line-height: 22.4px;
+      position: static;
+      z-index: auto;
+      border-radius: 12px;
+      margin-bottom: 1rem;
+
+    }
+
+    .scrollable-div {
+      overflow: auto;
+      width: 100%;
+      height: 400px;
+      overflow: scroll;
+      border-radius: 12px;
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+
+    .center {
+      text-align: center;
+    }
+
+    .middle {
+      margin: 0px auto 26px auto;
+      width: 91px;
+    }
+  </style>
 </head>
+
 <body>
-    <!-- HEADER -->
-    <header class="text-gray-400 bg-gray-900 body-font">
-        <div class="container mx-auto flex flex-wrap p-5 flex-col md:flex-row items-center">
-          <a class="flex title-font font-medium items-center text-white mb-4 md:mb-0" href="https://www.pushpendra.cf/">
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-10 h-10 text-white p-2 bg-blue-500 rounded-full" viewBox="0 0 24 24">
-              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
-            </svg>
-            <span class="ml-3 text-xl">PB<span style="color:#51a7fc; font-weight:bold;">!</span></span>
-          </a>
-          <nav class="md:ml-auto flex flex-wrap items-center text-base justify-center">
-            <a class="mr-5 hover:text-white" href="https://blog.pushpendra.cf/" target="_blank">Blog</a>
-            <a class="mr-5 hover:text-white" href="https://github.com/pushpendraa3" target="_blank">Github</a>
-            <a class="mr-5 hover:text-white" href="https://www.linkedin.com/in/pushpendraa3/" target="_blank">Linkedin</a>
-            <a class="mr-5 hover:text-white" href="https://twitter.com/Pushpendraa3" target="_blank">Twitter</a>
-            <a class="mr-5 hover:text-white" href="mailto:pushpendrasingh.91650@gmail.com">Send Email</a>
-          </nav>
-          <button class="inline-flex items-center bg-gray-800 border-0 py-1 px-3 focus:outline-none hover:bg-gray-700 rounded text-base mt-4 md:mt-0"><a href="https://pushpendraa3.github.io/404" target="_blank">Download Resume</a>
-            <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-4 h-4 ml-1" viewBox="0 0 24 24">
-              <path d="M5 12h14M12 5l7 7-7 7"></path>
-            </svg>
-          </button>
-        </div>
-      </header>
+  <!-- HEADER -->
+  <header class="text-gray-400 bg-gray-900 body-font">
+    <div class="container mx-auto flex flex-wrap p-5 flex-col md:flex-row items-center">
+      <a class="flex title-font font-medium items-center text-white mb-4 md:mb-0" href="https://www.pushpendra.cf/">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round"
+          stroke-linejoin="round" stroke-width="2" class="w-10 h-10 text-white p-2 bg-blue-500 rounded-full"
+          viewBox="0 0 24 24">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+        </svg>
+        <span class="ml-3 text-xl">PB<span style="color:#51a7fc; font-weight:bold;">!</span></span>
+      </a>
+      <nav class="md:ml-auto flex flex-wrap items-center text-base justify-center">
+        <a class="mr-5 hover:text-white" href="https://blog.pushpendra.cf/" target="_blank">Blog</a>
+        <a class="mr-5 hover:text-white" href="https://github.com/pushpendraa3" target="_blank">Github</a>
+        <a class="mr-5 hover:text-white" href="https://www.linkedin.com/in/pushpendraa3/" target="_blank">Linkedin</a>
+        <a class="mr-5 hover:text-white" href="https://twitter.com/Pushpendraa3" target="_blank">Twitter</a>
+        <a class="mr-5 hover:text-white" href="mailto:pushpendrasingh.91650@gmail.com">Send Email</a>
+      </nav>
+      <button
+        class="inline-flex items-center bg-gray-800 border-0 py-1 px-3 focus:outline-none hover:bg-gray-700 rounded text-base mt-4 md:mt-0"><a
+          href="https://drive.google.com/file/d/1OqSgKy11v-e8tg8sVfz5Jh4CGxD1ppEt/view?usp=sharing"
+          target="_blank">Download Resume</a>
+        <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          class="w-4 h-4 ml-1" viewBox="0 0 24 24">
+          <path d="M5 12h14M12 5l7 7-7 7"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
 
-      <!-- HERO -->
-      <section class="text-gray-400 bg-gray-900 body-font">
-        <div class="container mx-auto flex px-5 py-24 md:flex-row flex-col items-center">
-          <div class="lg:flex-grow md:w-1/2 lg:pr-24 md:pr-16 flex flex-col md:items-start md:text-left mb-16 md:mb-0 items-center text-center">
-            <h1 class="title-font sm:text-4xl text-3xl mb-4 font-medium text-white">HI!
-              <br class="hidden lg:inline-block" id="home-btn">I AM PUSHPENDRA</h1>
-            <p class="mb-8 leading-relaxed">A Performance Marketer</p>
-            <div class="flex justify-center">
-              <button class="inline-flex text-white bg-blue-500 border-0 py-2 px-6 focus:outline-none hover:bg-blue-600 rounded text-lg"><a href="#projects_container">View Projects</a></button>
-              <button class="ml-4 inline-flex text-gray-400 bg-gray-800 border-0 py-2 px-6 focus:outline-none hover:bg-gray-700 hover:text-white rounded text-lg"><a href="https://pushpendraa3.github.io/404" target="_blank">Download Resume</a></button>
-            </div>
-          </div>
-          <div class="lg:max-w-lg lg:w-full md:w-1/2 w-5/6">
-            <img class="object-cover object-center rounded" alt="hero" src="images/WhatsApp Image 2022-11-23 at 11.38.15 AM.jpeg">
-          </div>
-        </div>
-      </section>
+  <!-- HERO -->
+  <section class="text-gray-400 bg-gray-900 body-font">
+    <div class="container mx-auto flex px-5 py-24 md:flex-row flex-col items-center">
+      <div
+        class="lg:flex-grow md:w-1/2 lg:pr-24 md:pr-16 flex flex-col md:items-start md:text-left mb-16 md:mb-0 items-center text-center">
+        <h1 class="title-font sm:text-4xl text-3xl mb-4 font-medium text-white">HI!
+          <br class="hidden lg:inline-block" id="home-btn">I AM PUSHPENDRA
+        </h1>
 
-      <!-- ABOUT ME -->
+        <p class="mb-8 leading-relaxed">Performance Marketer | Google Ads | Meta Ads</p>
+
+        <p class="mb-8 leading-relaxed">
+          I work at the intersection of marketing, technology and analytics. I'm developing practical expertise in paid
+          advertising, campaign strategy and customer acquisition.
+        </p>
+        <div class="flex justify-center">
+          <button
+            class="inline-flex text-white bg-blue-500 border-0 py-2 px-6 focus:outline-none hover:bg-blue-600 rounded text-lg"><a
+              href="#projects_container">View Projects</a></button>
+          <button
+            class="ml-4 inline-flex text-gray-400 bg-gray-800 border-0 py-2 px-6 focus:outline-none hover:bg-gray-700 hover:text-white rounded text-lg"><a
+              href="https://drive.google.com/file/d/1OqSgKy11v-e8tg8sVfz5Jh4CGxD1ppEt/view?usp=sharing"
+              target="_blank">Download Resume</a></button>
+        </div>
+      </div>
+      <div class="lg:max-w-lg lg:w-full md:w-1/2 w-5/6">
+        <img class="object-cover object-center rounded" alt="hero"
+          src="images/WhatsApp Image 2022-11-23 at 11.38.15 AM.jpeg">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT ME -->
+  <section class="text-gray-400 bg-gray-900 body-font relative">
+    <div class="container px-5 mx-auto about-me">
+      <div class="flex flex-col text-center w-full">
+        <h1 class="sm:text-3xl text-2xl font-medium title-font mb-2 text-white">About Me</h1>
+        <div class="h-1 w-15 bg-blue-500 rounded middle"></div>
+        <p class="lg:w-2/3 mx-auto leading-relaxed text-base" style="width:90%;">I'm interested in understanding why
+          people buy, how businesses grow and how marketing connects the two. <br>
+
+          My focus is performance marketing — researching audiences, understanding customer intent, planning advertising
+          campaigns and using data to make better marketing decisions. <br>
+
+          I enjoy approaching marketing as a business problem rather than simply an advertising activity. This means
+          understanding the product, its customers, unit economics and the numbers behind customer acquisition. <br>
+
+          With a background in web development, I also bring an understanding of websites, landing pages and the
+          technical side of digital experiences. <br>
+
+          I'm currently building my skills through structured learning and practical business case studies.</p>
+      </div>
+    </div>
+  </section>
+  <!-- PROJECTS -->
+  <section class="text-gray-400 body-font bg-gray-900">
+    <div class="container px-5 py-24 mx-auto">
+      <div class="flex flex-wrap w-full mb-20">
+        <div class="lg:w-1/2 w-full mb-6 lg:mb-0">
+          <h1 id="projects_container">Projects</h1>
+          <div class="h-1 w-20 bg-blue-500 rounded"></div>
+        </div>
+      </div>
+      <!-- PROJECT LISTINGS -->
+      <!-- marketing Case Study - English club project - h3 -->
+
       <section class="text-gray-400 bg-gray-900 body-font relative">
         <div class="container px-5 mx-auto about-me">
           <div class="flex flex-col text-center w-full">
-            <h1 class="sm:text-3xl text-2xl font-medium title-font mb-2 text-white">About Me</h1>
-            <div class="h-1 w-15 bg-blue-500 rounded middle"></div>
-            <p class="lg:w-2/3 mx-auto leading-relaxed text-base" style="width:90%;" >I'm building my career in performance marketing. I understand campaigns, business objectives, customer acquisition and data-driven decision-making</p>
+            <h1 class="sm:text-3xl text-2xl font-medium title-font mb-2 text-white">English Speaking Community —
+              Customer Acquisition Strategy</h1>
+            <!-- <div class="h-1 w-15 bg-blue-500 rounded middle"></div> -->
+            <p class="lg:w-2/3 mx-auto leading-relaxed text-base" style="width:90%;">
+              Performance Marketing | Google Ads | Audience Research | Marketing Analytics
+            </p>
+
+            <p class="lg:w-2/3 mx-auto leading-relaxed text-base" style="width:90%;">
+              Developed a customer acquisition strategy for an online English-speaking membership community, covering
+              audience research, advertising strategy, campaign planning and acquisition economics.
+            </p>
+            <p class="lg:w-2/3 mx-auto leading-relaxed text-base" style="width:90%;">
+              Key Deliverables:
+            </p>
+
+            <p class="lg:w-2/3 mx-auto leading-relaxed text-base" style="width:90%;">
+              - Target audience and competitor research.<br>
+              - Customer acquisition and channel strategy.<br>
+              - Google Search Ads campaign structure and planning.<br>
+              - Keyword research and budget estimation.<br>
+              - Pricing, unit economics and break-even CPL/CPA calculations.<br>
+              - Lead funnel and conversion tracking plan.
+            </p>
+            <p class="lg:w-2/3 mx-auto leading-relaxed text-base" style="width:90%;">Project Status: Strategy and
+              pre-launch planning completed. Campaign not yet launched.</p>
+          </div>
+          <div class="project-links">
+            <a href="https://drive.google.com/drive/folders/1UC0djUq5HCgGJJuxRPiivOjveRGxqj1x" target="_blank"
+              rel="noopener noreferrer">
+              View Case Study Documents ↗
+            </a>
           </div>
         </div>
       </section>
-      <!-- PROJECTS -->
-      <section class="text-gray-400 body-font bg-gray-900">
-        <div class="container px-5 py-24 mx-auto">
-          <div class="flex flex-wrap w-full mb-20">
-            <div class="lg:w-1/2 w-full mb-6 lg:mb-0">
-              <h1 class="sm:text-3xl text-2xl font-medium title-font mb-2 text-white"><a id="projects_container" href="">Projects</a></h1>
-              <div class="h-1 w-20 bg-blue-500 rounded"></div>
-            </div>           
-          </div>
-          <div class="flex flex-wrap -m-4">
-            <div class="xl:w-1/4 md:w-1/2 p-4">
-              <a href="https://parcel.io/e/42b840a4-4cb1-43bb-b4d5-0e714037d86e?" target="_blank">
-                <div class="bg-gray-800 bg-opacity-40 p-6 rounded-lg">
-                  <div class="scrollable-div">
-                    <img class="scrollable-img " src="images/project/email-dark.png" alt="email template dark mode">
-                  </div>
-                  <h2 class="text-lg text-white font-medium title-font center">Eco-Homes Inc</h2>
-                </div>
-              </a>
-            </div>
-            <!-- project one -->
-            <div class="xl:w-1/4 md:w-1/2 p-4">
-              <a href="https://pushpendraa3.github.io/Herman-Miller/" target="_blank">
-                <div class="bg-gray-800 bg-opacity-40 p-6 rounded-lg">
-                  <div class="scrollable-div">
-                    <img class="scrollable-img " src="images/project/project01.png" alt="Herman Miller email template">
-                  </div>
-                  <h2 class="text-lg text-white font-medium title-font center">Herman-Miller</h2>
-                </div>
-              </a>
-            </div>
-            <!-- project one ETON-NEWSLETTER-->
-            <div class="xl:w-1/4 md:w-1/2 p-4">
-              <a href="https://pushpendraa3.github.io/ETON-newsletter/" target="_blank">
-                <div class="bg-gray-800 bg-opacity-40 p-6 rounded-lg">
-                  <div class="scrollable-div">
-                    <img class="scrollable-img" src="images/project/email-preview.png" alt="Herman Miller email template">
-                  </div>
-                  <h2 class="text-lg text-white font-medium title-font center">ETON</h2>
-                </div>
-              </a>
-            </div>
-            <!-- project two -->
-            <div class="xl:w-1/4 md:w-1/2 p-4"><a href="https://pushpendraa3.github.io/creating-a-future-proof-email-without-media-queries/" target="_blank">
-              <div class="bg-gray-800 bg-opacity-40 p-6 rounded-lg">
-                <div class="scrollable-div">
-                  <img class="scrollable-img" src="images/project/project02.png" alt="Responsive email template">
-                </div>
-                <h2 class="text-lg text-white font-medium title-font center">Responsive email template</h2>
-              </div></a>
-            </div>
-            
-            <!-- project three -->
-            <div class="xl:w-1/4 md:w-1/2 p-4"><a href="https://pushpendraa3.github.io/responsive-email/" target="_blank">
-              <div class="bg-gray-800 bg-opacity-40 p-6 rounded-lg">
-                <div class=" scrollable-div">
-                <img class=" scrollable-img" src="images/project/project03.png" alt="content">
-                </div>
-                <h2 class="text-lg text-white font-medium title-font center">Responsive email template</h2>
-              </div></a>
-            </div>
-            
-            <!-- project five -->
-            <div class="xl:w-1/4 md:w-1/2 p-4"><a href="https://pushpendraa3.github.io/build-an-html-email-template-from-scratch/" target="_blank">
-              <div class="bg-gray-800 bg-opacity-40 p-6 rounded-lg">
-                <div class=" scrollable-div">
-                <img class=" scrollable-img" src="images/project/project05.png" alt="content">
-                </div>
-                <h2 class="text-lg text-white font-medium title-font center">Basic email template</h2>
-              </div></a>
-            </div>
-             <!-- project five -->
-             <div class="xl:w-1/4 md:w-1/2 p-4"><a href="https://pushpendraa3.github.io/email/" target="_blank">
-              <div class="bg-gray-800 bg-opacity-40 p-6 rounded-lg">
-                <div class=" scrollable-div">
-                <img class=" scrollable-img" src="images/project/project04.png" alt="content">
-                </div>
-                <h2 class="text-lg text-white font-medium title-font center">THIS WEBSITE</h2>
-              </div></a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      
-
-      <!-- EDUCATION -->
-      
-      <section class="text-gray-400 bg-gray-900 body-font overflow-hidden">
-         
-  
-      <br>
-      <br>
-           <div class="lg:w-1/2 w-full mb-6 lg:mb-0" style="margin-left:20px;">
-            <h1 class="sm:text-3xl text-2xl font-medium title-font mb-2 text-white">Education</h1>
-            <div class="h-1 w-20 bg-blue-500 rounded"></div>
-          </div>           
-        <div class="container px-5 py-24 mx-auto">
-          <div class="-my-8 divide-y-2 divide-gray-800">
-
-            <div class="py-8 flex flex-wrap md:flex-nowrap">
-              <div class="md:w-64 md:mb-0 mb-6 flex-shrink-0 flex flex-col">
-                <span class="font-semibold title-font text-white"><a href="https://sandeepsappal.in">SANDEEPSAPPAL.IN</a></span>
-                <span class="mt-1 text-gray-500 text-sm">May 2025-Present</span>
-              </div>
-              <div class="md:flex-grow">
-                <h2 class="text-2xl font-medium text-white title-font mb-2">WEB DEVELOPMENT</h2>
-                <p class="leading-relaxed">
-                  - Recently started, learning webDev practically.  
-                </p>
-              </div>
-            </div>
-
-            <div class="py-8 flex flex-wrap md:flex-nowrap">
-              <div class="md:w-64 md:mb-0 mb-6 flex-shrink-0 flex flex-col">
-                <span class="font-semibold title-font text-white">INTERNET</span>
-                <span class="mt-1 text-gray-500 text-sm">Jan 2024-Apr 2025</span>
-              </div>
-              <div class="md:flex-grow">
-                <h2 class="text-2xl font-medium text-white title-font mb-2">WEB DEVELOPMENT</h2>
-                <p class="leading-relaxed">
-                  - Learnt various aspects of coding.
-                </p>
-                <p class="leading-relaxed">
-                  - Initially tried to learn webDev all online, later realised importance of having a peer group.  
-                </p>
-              </div>
-            </div>
-
-            <div class="py-8 flex flex-wrap md:flex-nowrap">
-              <div class="md:w-64 md:mb-0 mb-6 flex-shrink-0 flex flex-col">
-                <span class="font-semibold title-font text-white">INTERNET</span>
-                <span class="mt-1 text-gray-500 text-sm">Nov 2022-Dec 2023</span>
-              </div>
-              <div class="md:flex-grow">
-                <h2 class="text-2xl font-medium text-white title-font mb-2">EMAIL CODING</h2>
-                <p class="leading-relaxed">
-                  - Became job ready in email coding.
-                </p>
-                <p class="leading-relaxed">
-                  - Appeared for interviews. Didn't joined.
-                </p>
-              </div>
-            </div>
-
-
-            <div class="py-8 flex border-t-2 border-gray-800 flex-wrap md:flex-nowrap">
-              <div class="md:w-64 md:mb-0 mb-6 flex-shrink-0 flex flex-col">
-                <span class="font-semibold title-font text-white">JIWAJI UNIVERSITY</span>
-                <span class="mt-1 text-gray-500 text-sm">2019-2023</span>
-              </div>
-              <div class="md:flex-grow">
-                <h2 class="text-2xl font-medium text-white title-font mb-2">BACHELOR OF ARTS (GEOGRAPHY)</h2>
-                <p class="leading-relaxed">
-                  - taught technical skills (like excel, powerpoint) to various groups (average size - 30 people)
-                  <br>- took active part in college counselling group and provided counselling to several juniors
-                </p>
-              
-              </div>
-            </div>
-            <div class="py-8 flex border-t-2 border-gray-800 flex-wrap md:flex-nowrap">
-              <div class="md:w-64 md:mb-0 mb-6 flex-shrink-0 flex flex-col">
-                <span class="font-semibold title-font text-white">NATIONAL CADET CORPS (NCC)</span>
-                <span class="mt-1 text-gray-500 text-sm">2019-2021</span>
-              </div>
-              <div class="md:flex-grow">
-                <h2 class="text-2xl font-medium text-white title-font mb-2">Cadet -> Lance Corporal -> Corporal -> (Drill Instructor)</h2>
-                <p class="leading-relaxed">
-                  - taught drill, military basic turnout and discipline to 155 cadets including juniors, seniors and batchmates.
-                  <br>- worked on maintaining the documentation of all the cadets.
-                  <br>- volunteered and led a team of 58 people to help district administration during COVID-19 crisis.
-                  <br>- participated in multiple adventure camps during the tenure.</p>
-              
-              </div>
-            </div>
-            <div class="py-8 flex border-t-2 border-gray-800 flex-wrap md:flex-nowrap">
-              <div class="md:w-64 md:mb-0 mb-6 flex-shrink-0 flex flex-col">
-                <span class="font-semibold title-font text-white">HIGH SCHOOL</span>
-                <span class="mt-1 text-gray-500 text-sm">2003-2019</span>
-              </div>
-              <div class="md:flex-grow">
-                <h2 class="text-2xl font-medium text-white title-font mb-2">TSS INTERNATIONAL SCHOOL</h2>
-                <p class="leading-relaxed">
-                  - Had been the <span style="font-weight: bold;">Headboy</span> of the school.
-                  <br>- Participated in several <span style="font-weight: bold;">science exhibitions.</span>
-                  <br>- Prepared multiple <span style="font-weight: bold;">working models</span> to demonstrate various concepts of science.</p>
-                
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- FOOTER -->
+      <!-- Write email marketing - coded emails in h3 -->
       <section class="text-gray-400 bg-gray-900 body-font relative">
-        <div class="container px-5 mx-auto">
-          <div class="flex flex-col text-center w-full mb-12">
-            <h1 class="sm:text-3xl text-2xl font-medium title-font mb-2 text-white">Contact Me</h1>
-            <div class="h-1 w-15 bg-blue-500 rounded middle"></div>
-            <p class="lg:w-2/3 mx-auto leading-relaxed text-base" style="width:100%;" >If you have a project that you want to get started, think you need my help with something or just fancy saying 'Hi' then <span style="font-weight: bold;"><a href="mailto:pushpendrasingh.91650@gmail.com">get in touch.</a></span></p>
-          </div>
-          <div class="lg:w-1/2 md:w-2/3 mx-auto">
-            <div class="flex flex-wrap -m-2">
-      
-              <div class="p-2 w-full">
-                <button class="flex mx-auto text-white bg-blue-500 border-0 py-2 px-8 focus:outline-none hover:bg-blue-600 rounded text-lg"><a href="mailto:pushpendrasingh.91650@gmail.com">Send Email</a></button>
-              </div>
+        <div class="container px-5 mx-auto about-me">
+          <div class="flex flex-col text-center w-full">
+            <h2 class="sm:text-3xl text-2xl font-medium title-font mb-2 text-white">Selected Email Development Projects
+            </h2>
+            <!-- <div class="h-1 w-15 bg-blue-500 rounded middle"></div> -->
 
-              
-              <div class="p-2 w-full pt-8 mt-8 border-t border-gray-800 text-center">
-                <!-- footer icons -->
-                <!-- outer box -->
-              <header class="text-gray-400 bg-gray-900 body-font"> 
-                <div class="container mx-auto flex flex-wrap p-5 flex-col md:flex-row items-center">
-                  
-                  <!-- inner box -->
-                  <nav class="md:ml-auto flex flex-wrap items-center text-base justify-center">
-                    
-                    <a class="mr-5 hover:text-white" href="#home-btn">Home</a>
-                    <a class="mr-5 hover:text-white" href="#projects_container">Projects</a>
-                    <a class="mr-5 hover:text-white" href="https://github.com/pushpendraa3" target="_blank">Github (get code)</a>
-                    <a class="mr-5 hover:text-white" href="https://www.linkedin.com/in/pushpendraa3/" target="_blank">Linkedin</a>
-                    <a class="mr-5 hover:text-white" href="https://twitter.com/Pushpendraa3" target="_blank">Twitter</a>
-                    <a class="mr-5 hover:text-white" href="mailto:pushpendrasingh.91650@gmail.com">Send Email</a>
-                    <a class="mr-5 hover:text-white" href="https://blog.pushpendra.cf/" target="_blank">Blog</a>
-                  </nav>
-                  
-                </div>
-              </header>
-              <!-- footer icons ends here -->
-                <hr style="margin: 20px auto 40px auto; width: 100%; border:0; border-bottom: 1px solid; opacity: 0.2;">
-                <a class="text-blue-400" href="mailto:pushpendrasingh.91650@gmail.com">&copy;  pushpendrasingh.91650@gmail.com 2023</a>
-                <hr style="margin: 60px auto 0 auto; width: 100%; border:0; border-bottom: 0 solid; opacity: 0;">
-              </div>
-            </div>
           </div>
         </div>
       </section>
+      <div class="flex flex-wrap -m-4">
+        <div class="xl:w-1/4 md:w-1/2 p-4">
+          <a href="https://parcel.io/e/42b840a4-4cb1-43bb-b4d5-0e714037d86e?" target="_blank">
+            <div class="bg-gray-800 bg-opacity-40 p-6 rounded-lg">
+              <div class="scrollable-div">
+                <img class="scrollable-img " src="images/project/email-dark.png" alt="email template dark mode">
+              </div>
+              <h2 class="text-lg text-white font-medium title-font center">Eco-Homes Inc</h2>
+            </div>
+          </a>
+        </div>
+        <!-- project one -->
+        <div class="xl:w-1/4 md:w-1/2 p-4">
+          <a href="https://pushpendraa3.github.io/Herman-Miller/" target="_blank">
+            <div class="bg-gray-800 bg-opacity-40 p-6 rounded-lg">
+              <div class="scrollable-div">
+                <img class="scrollable-img " src="images/project/project01.png" alt="Herman Miller email template">
+              </div>
+              <h2 class="text-lg text-white font-medium title-font center">Herman-Miller</h2>
+            </div>
+          </a>
+        </div>
+        <!-- project one ETON-NEWSLETTER-->
+        <div class="xl:w-1/4 md:w-1/2 p-4">
+          <a href="https://pushpendraa3.github.io/ETON-newsletter/" target="_blank">
+            <div class="bg-gray-800 bg-opacity-40 p-6 rounded-lg">
+              <div class="scrollable-div">
+                <img class="scrollable-img" src="images/project/email-preview.png" alt="Herman Miller email template">
+              </div>
+              <h2 class="text-lg text-white font-medium title-font center">ETON</h2>
+            </div>
+          </a>
+        </div>
+        <!-- project two -->
+        <div class="xl:w-1/4 md:w-1/2 p-4"><a
+            href="https://pushpendraa3.github.io/creating-a-future-proof-email-without-media-queries/" target="_blank">
+            <div class="bg-gray-800 bg-opacity-40 p-6 rounded-lg">
+              <div class="scrollable-div">
+                <img class="scrollable-img" src="images/project/project02.png" alt="Responsive email template">
+              </div>
+              <h2 class="text-lg text-white font-medium title-font center">Responsive email template</h2>
+            </div>
+          </a>
+        </div>
+
+        <!-- project three -->
+        <div class="xl:w-1/4 md:w-1/2 p-4"><a href="https://pushpendraa3.github.io/responsive-email/" target="_blank">
+            <div class="bg-gray-800 bg-opacity-40 p-6 rounded-lg">
+              <div class=" scrollable-div">
+                <img class=" scrollable-img" src="images/project/project03.png" alt="content">
+              </div>
+              <h2 class="text-lg text-white font-medium title-font center">Responsive email template</h2>
+            </div>
+          </a>
+        </div>
+
+        <!-- project five -->
+        <div class="xl:w-1/4 md:w-1/2 p-4"><a
+            href="https://pushpendraa3.github.io/build-an-html-email-template-from-scratch/" target="_blank">
+            <div class="bg-gray-800 bg-opacity-40 p-6 rounded-lg">
+              <div class=" scrollable-div">
+                <img class=" scrollable-img" src="images/project/project05.png" alt="content">
+              </div>
+              <h2 class="text-lg text-white font-medium title-font center">Basic email template</h2>
+            </div>
+          </a>
+        </div>
+        <!-- project five -->
+        <div class="xl:w-1/4 md:w-1/2 p-4"><a href="https://pushpendraa3.github.io/email/" target="_blank">
+            <div class="bg-gray-800 bg-opacity-40 p-6 rounded-lg">
+              <div class=" scrollable-div">
+                <img class=" scrollable-img" src="images/project/project04.png" alt="content">
+              </div>
+              <h2 class="text-lg text-white font-medium title-font center">Personal Portfolio Website</h2>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- EDUCATION -->
+
+  <section class="text-gray-400 bg-gray-900 body-font overflow-hidden">
+
+
+    <br>
+    <br>
+    <div class="lg:w-1/2 w-full mb-6 lg:mb-0" style="margin-left:20px;">
+      <h1 class="sm:text-3xl text-2xl font-medium title-font mb-2 text-white">Education</h1>
+      <div class="h-1 w-20 bg-blue-500 rounded"></div>
+    </div>
+    <div class="container px-5 py-24 mx-auto">
+      <div class="-my-8 divide-y-2 divide-gray-800">
+
+        <div class="py-8 flex flex-wrap md:flex-nowrap">
+          <div class="md:w-64 md:mb-0 mb-6 flex-shrink-0 flex flex-col">
+            <span class="font-semibold title-font text-white"><a href="https://utdigitalmedia.com/">UMAR
+                TAZKEER</a></span>
+            <span class="mt-1 text-gray-500 text-sm">Present</span>
+          </div>
+          <div class="md:flex-grow">
+            <h2 class="text-2xl font-medium text-white title-font mb-2">Digital Marketing - Performance Marketing</h2>
+            <p class="leading-relaxed">
+              - Learning performance marketing with a focus on Google Ads and Meta Ads. <br>
+
+              - Understanding campaign planning, keyword research, audience targeting and lead generation. <br>
+
+              - Learning conversion tracking, campaign measurement and optimisation. <br>
+
+              - Developing practical skills in marketing analytics and advertising metrics such as CPC, CTR, CPL, CPA
+              and ROAS. <br>
+
+              - Applying concepts through hands-on campaign planning and business case studies. <br>
+            </p>
+          </div>
+        </div>
+
+        <div class="py-8 flex flex-wrap md:flex-nowrap">
+          <div class="md:w-64 md:mb-0 mb-6 flex-shrink-0 flex flex-col">
+            <span class="font-semibold title-font text-white">INTERNET</span>
+            <span class="mt-1 text-gray-500 text-sm">Jan 2024-Apr 2025</span>
+          </div>
+          <div class="md:flex-grow">
+            <h2 class="text-2xl font-medium text-white title-font mb-2">WEB DEVELOPMENT</h2>
+            <p class="leading-relaxed">
+              - Learned front-end and back-end development through independent study and practical projects.
+            </p>
+          </div>
+        </div>
+
+        <div class="py-8 flex flex-wrap md:flex-nowrap">
+          <div class="md:w-64 md:mb-0 mb-6 flex-shrink-0 flex flex-col">
+            <span class="font-semibold title-font text-white">INTERNET</span>
+            <span class="mt-1 text-gray-500 text-sm">Nov 2022-Dec 2023</span>
+          </div>
+          <div class="md:flex-grow">
+            <h2 class="text-2xl font-medium text-white title-font mb-2">EMAIL CODING</h2>
+            <p class="leading-relaxed">
+              - Learned to build responsive HTML email templates and work with email-specific coding practices.
+            </p>
+          </div>
+        </div>
+
+
+        <div class="py-8 flex border-t-2 border-gray-800 flex-wrap md:flex-nowrap">
+          <div class="md:w-64 md:mb-0 mb-6 flex-shrink-0 flex flex-col">
+            <span class="font-semibold title-font text-white">JIWAJI UNIVERSITY</span>
+            <span class="mt-1 text-gray-500 text-sm">2019-2023</span>
+          </div>
+          <div class="md:flex-grow">
+            <h2 class="text-2xl font-medium text-white title-font mb-2">BACHELOR OF ARTS (GEOGRAPHY)</h2>
+            <p class="leading-relaxed">
+              - Taught technical skills, including Excel and PowerPoint, to groups of approximately 30 students.
+              <br>
+              - Actively participated in the college counselling group and supported several junior students.
+            </p>
+
+          </div>
+        </div>
+        <div class="py-8 flex border-t-2 border-gray-800 flex-wrap md:flex-nowrap">
+          <div class="md:w-64 md:mb-0 mb-6 flex-shrink-0 flex flex-col">
+            <span class="font-semibold title-font text-white">NATIONAL CADET CORPS (NCC)</span>
+            <span class="mt-1 text-gray-500 text-sm">2019-2021</span>
+          </div>
+          <div class="md:flex-grow">
+            <h2 class="text-2xl font-medium text-white title-font mb-2">Cadet -> Lance Corporal -> Corporal -> (Drill
+              Instructor)</h2>
+            <p class="leading-relaxed">
+              - Trained 155 cadets in drill, military turnout and discipline, including juniors, seniors and batchmates.
+              <br>
+              - Maintained documentation and records for cadets.
+              <br>
+              - Led a 58-member volunteer team supporting the district administration during the COVID-19 crisis.
+              <br>
+              - Participated in multiple adventure camps during my tenure.
+            </p>
+
+          </div>
+        </div>
+        <div class="py-8 flex border-t-2 border-gray-800 flex-wrap md:flex-nowrap">
+          <div class="md:w-64 md:mb-0 mb-6 flex-shrink-0 flex flex-col">
+            <span class="font-semibold title-font text-white">HIGH SCHOOL</span>
+            <span class="mt-1 text-gray-500 text-sm">2003-2019</span>
+          </div>
+          <div class="md:flex-grow">
+            <h2 class="text-2xl font-medium text-white title-font mb-2">TSS INTERNATIONAL SCHOOL</h2>
+            <p class="leading-relaxed">
+              - Served as the Headboy of the school.
+              <br>
+              - Participated in several science exhibitions.
+              <br>
+              - Built working models to demonstrate scientific concepts.
+            </p>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <section class="text-gray-400 bg-gray-900 body-font relative">
+    <div class="container px-5 mx-auto">
+      <div class="flex flex-col text-center w-full mb-12">
+        <h1 class="sm:text-3xl text-2xl font-medium title-font mb-2 text-white">Contact Me</h1>
+        <div class="h-1 w-15 bg-blue-500 rounded middle"></div>
+        <p class="lg:w-2/3 mx-auto leading-relaxed text-base" style="width:100%;">I'm always interested in connecting
+          with marketing professionals, agencies and businesses. If you'd like to discuss an opportunity or exchange
+          ideas, feel free to
+          <span style="font-weight: bold;"><a href="mailto:pushpendrasingh.91650@gmail.com">get in touch.</a></span>
+        </p>
+      </div>
+      <div class="lg:w-1/2 md:w-2/3 mx-auto">
+        <div class="flex flex-wrap -m-2">
+
+          <div class="p-2 w-full">
+            <button
+              class="flex mx-auto text-white bg-blue-500 border-0 py-2 px-8 focus:outline-none hover:bg-blue-600 rounded text-lg"><a
+                href="mailto:pushpendrasingh.91650@gmail.com">Send Email</a></button>
+          </div>
+
+
+          <div class="p-2 w-full pt-8 mt-8 border-t border-gray-800 text-center">
+            <!-- footer icons -->
+            <!-- outer box -->
+            <header class="text-gray-400 bg-gray-900 body-font">
+              <div class="container mx-auto flex flex-wrap p-5 flex-col md:flex-row items-center">
+
+                <!-- inner box -->
+                <nav class="md:ml-auto flex flex-wrap items-center text-base justify-center">
+
+                  <a class="mr-5 hover:text-white" href="#home-btn">Home</a>
+                  <a class="mr-5 hover:text-white" href="#projects_container">Projects</a>
+                  <a class="mr-5 hover:text-white" href="https://github.com/pushpendraa3" target="_blank">Github (get
+                    code)</a>
+                  <a class="mr-5 hover:text-white" href="https://www.linkedin.com/in/pushpendraa3/"
+                    target="_blank">Linkedin</a>
+                  <a class="mr-5 hover:text-white" href="https://twitter.com/Pushpendraa3" target="_blank">Twitter</a>
+                  <a class="mr-5 hover:text-white" href="mailto:pushpendrasingh.91650@gmail.com">Send Email</a>
+                  <a class="mr-5 hover:text-white" href="https://blog.pushpendra.cf/" target="_blank">Blog</a>
+                </nav>
+
+              </div>
+            </header>
+            <!-- footer icons ends here -->
+            <hr style="margin: 20px auto 40px auto; width: 100%; border:0; border-bottom: 1px solid; opacity: 0.2;">
+            <a class="text-blue-400" href="mailto:pushpendrasingh.91650@gmail.com">&copy; Pushpendra Singh Bhadoriya
+              2026</a>
+            <hr style="margin: 60px auto 0 auto; width: 100%; border:0; border-bottom: 0 solid; opacity: 0;">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 </body>
+
 </html>
-
-
-
